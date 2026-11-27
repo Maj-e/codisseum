@@ -1,0 +1,17 @@
+name: El Velo de la Invitación
+author: Matteo
+category: Forensics
+value: 100
+type: standard
+state: visible
+description: |-
+  Muchos miran, pero pocos ven. La invitación es solo un velo tendido sobre la verdad.
+  El mensaje de los dioses no se lee, se revela.
+flags:
+  - flag{1nv1s1ble}
+hints:
+  - content: "Lo que el ojo mortal confunde con el fondo, una herramienta que juegue con los colores o los planos de bits lo separa (prueba StegOnline o Aperi'Solve)."
+    cost: 20
+tags: [imagen, principiante]
+files:
+  - dist/invitacion_juegos_piticos.png

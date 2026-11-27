@@ -1,0 +1,29 @@
+name: El Eco del Oráculo
+author: Miguel
+category: Misc
+value: 100
+type: standard
+state: visible
+description: |-
+  Buscando respuestas, el guerrero Hades lanzó una piedra al negro Estanque de la Pitia
+  con precisión matemática. El agua no respondió con ondas uniformes, sino con un pulso rítmico.
+
+  El patrón se repitió sobre el cristal líquido:
+
+  - Un toque breve seguido de uno largo, y dos breves más.
+  - Tres pulsos largos, cortando la superficie.
+  - Dos largos consecutivos, rematados por uno corto.
+  - De nuevo, tres pulsos largos y profundos.
+  - Finalmente, tres suspiros breves y rápidos.
+
+  Y allí, en aquel mensaje divino, encontró la respuesta a sus preguntas.
+
+  Formato: `flag{RESPUESTA}`
+flags:
+  - type: static
+    content: flag{LOGOS}
+    data: case_insensitive
+hints:
+  - content: "El Oráculo no habla con palabras, sino con frecuencias. Observa el estanque no por lo que dibuja, sino por cuánto tiempo insiste cada onda antes de desvanecerse. En la Fócida, la brevedad es un suspiro (.) y la persistencia es un mandato (-)."
+    cost: 20
+tags: [morse, principiante]

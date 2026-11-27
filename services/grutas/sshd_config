@@ -1,0 +1,18 @@
+Port 22
+PermitRootLogin no
+AllowUsers __PLAYER__
+PasswordAuthentication yes
+KbdInteractiveAuthentication no
+UsePAM yes
+PrintMotd yes
+AllowTcpForwarding no
+AllowAgentForwarding no
+AllowStreamLocalForwarding no
+GatewayPorts no
+X11Forwarding no
+PermitTunnel no
+PermitUserEnvironment no
+MaxSessions 4
+MaxStartups 30:30:100
+ClientAliveInterval 120
+Subsystem sftp internal-sftp

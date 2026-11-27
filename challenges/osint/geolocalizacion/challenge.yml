@@ -1,0 +1,32 @@
+name: Allí Donde el Metal Adopta Forma Divina
+author: Luis
+category: OSINT
+value: 200
+type: standard
+state: visible
+description: |-
+  Las deidades de Simia IV no se conformaron con dividir su propio mundo. Su necesidad de competir
+  las ha llevado más lejos… incluso hasta la Tierra.
+
+  Han comenzado a reclamar antiguos símbolos de poder, apropiándose de los dioses que una vez
+  creísteis vuestros.
+
+  Allí donde el metal adopta forma divina, han dejado su marca… Aunque no todos los humanos han
+  aceptado su llegada. Void sembró la polémica con el símbolo, Olympus generó el debate y Hades
+  el rechazo y la conversación entre quienes lo contemplaban.
+
+  No está oculto, pero tampoco es evidente. A veces, lo importante no es lo que ves… sino hacia
+  dónde mira.
+
+  Encuentra el lugar exacto donde descansa el símbolo y quizás no seas el primero en cuestionar
+  su presencia.
+
+  Formato de la flag: `flag{XX.XXX_-X.XXX}` (latitud_longitud, 3 decimales)
+flags:
+  - flag{36.717_-4.419}
+hints:
+  - content: "Se necesita una localización."
+    cost: 40
+tags: [geoint]
+files:
+  - dist/simbolo.jpg

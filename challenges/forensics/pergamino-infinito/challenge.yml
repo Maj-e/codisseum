@@ -1,0 +1,18 @@
+name: El Pergamino Infinito de las Musas
+author: Codisseum
+category: Forensics
+value: 100
+type: standard
+state: visible
+description: |-
+  Las Musas han escrito cada canto entonado en honor a Apolo en un solo pergamino.
+  Es tan extenso que un mortal tardaría eones en leerlo. Solo quien sepa invocar
+  el filtro del conocimiento encontrará la estrofa que contiene la verdad divina.
+flags:
+  - flag{gr3p_th3_muf4s_s0ng}
+hints:
+  - content: "No intentes leer cada palabra del papiro. Usa un filtro que busque solo el patrón de los elegidos: flag{"
+    cost: 20
+tags: [linux, grep, principiante]
+files:
+  - dist/pergamino.txt

@@ -1,0 +1,18 @@
+name: La Ofrenda de la Serpiente
+author: Codisseum
+category: Forensics
+value: 150
+type: standard
+state: visible
+description: |-
+  Antes de exhalar su último aliento, Pitón entregó una imagen que parece representar su derrota.
+  Sin embargo, los sacerdotes sospechan que es un Caballo de Troya: su apariencia es un velo
+  que oculta una esencia distinta en su interior.
+flags:
+  - flag{tr0jan_h0rs3_byt3s}
+hints:
+  - content: "Las apariencias engañan en el Codisseum. Interroga al archivo por su verdadera naturaleza, no por el nombre que lleva en su superficie."
+    cost: 30
+tags: [magic-bytes, linux]
+files:
+  - dist/ofrenda_piton.jpg

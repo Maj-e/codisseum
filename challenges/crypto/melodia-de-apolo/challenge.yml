@@ -1,0 +1,26 @@
+name: La Melodía de Apolo
+author: Sergey
+category: Crypto
+value: 200
+type: standard
+state: visible
+description: |-
+  Apolo grabó el secreto final en una estela de mármol, pero lo protegió con la melodía de su lira.
+  Solo quien haya escuchado el eco de Delfos conoce el instrumento que abre esta puerta.
+
+  ```
+  Pv vl xwetp Xrryijo, owedp tr spzgipvke nipo,
+  Lxflz metpzio pt lleqdo dmtrpbf dpt fltugo.
+  Wi dudqta pa vl wmegfiae om cod lzodmj.
+  Sztf lza uirvfs wtvglv yadbr abcz.
+
+  fwix{ll_ulstkr_vpvte_lt_taza}
+  ```
+flags:
+  - flag{la_musica_vence_al_caos}
+hints:
+  - content: "La clave para resolver este enigma la encontrarás en El Eco de Delfos."
+    cost: 30
+tags: [vigenere]
+requirements:
+  - El Eco de Delfos

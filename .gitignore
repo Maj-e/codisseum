@@ -1,0 +1,10 @@
+.env
+out/
+# ficheros generados por gen.py (se regeneran con ./deploy.sh build)
+challenges/stego/canto-visual/dist/
+challenges/stego/eco-zona-nula/dist/
+challenges/forensics/velo-invitacion/dist/
+challenges/forensics/sombra-del-autor/dist/
+challenges/forensics/pergamino-infinito/dist/
+challenges/forensics/ofrenda-serpiente/dist/
+__pycache__/

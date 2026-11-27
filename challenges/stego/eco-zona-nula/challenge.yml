@@ -1,0 +1,20 @@
+# BORRADOR: el enunciado y la flag originales se perdieron (sólo quedaba "SSTV" y la
+# herramienta en las notas). Texto y flag reinventados -> revisar y pasar a state: visible.
+name: El Eco de la Zona Nula
+author: Codisseum
+category: Stego
+value: 250
+type: standard
+state: hidden
+description: |-
+  Desde la Zona Nula de Simia IV llega una transmisión que nadie consigue entender:
+  chirridos, silbidos, un canto de máquinas. Los antiguos radioaficionados del Olimpo
+  decían que algunas voces no se escuchan... se **ven**, línea a línea.
+flags:
+  - flag{3c0_d3_l4_z0n4_nul4}
+hints:
+  - content: "Los dioses de la radio enviaban imágenes lentas por el éter. Busca cómo se llamaba esa televisión de barrido lento."
+    cost: 40
+tags: [audio, sstv]
+files:
+  - dist/transmision_zona_nula.wav

@@ -1,0 +1,17 @@
+name: Las Grutas de la Fócida
+author: Codisseum
+category: Linux
+value: 200
+type: standard
+state: visible
+description: |-
+  Te has adentrado en las profundidades de la tierra donde los vapores de la Pitia surgen.
+  Entre miles de vasijas olvidadas, debes encontrar aquella que pesa exactamente **42 dracmas**
+  y pertenece a la **Suma Sacerdotisa** para obtener su bendición.
+connection_info: "ssh {{GRUTAS_USER}}@{{PUBLIC_HOST}} -p {{SSH_PORT}}   (contraseña: {{GRUTAS_PASSWORD}})"
+flags:
+  - flag{f1nd_th3_pyth1an_v4p0rs}
+hints:
+  - content: "Para navegar por el abismo, busca la precisión: el nombre de la llave, el peso exacto de la piedra y quién es su dueño."
+    cost: 40
+tags: [linux, find, ssh]
