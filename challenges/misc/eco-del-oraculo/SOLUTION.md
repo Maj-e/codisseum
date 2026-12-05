@@ -1,7 +1,7 @@
-# El Eco del Oráculo — solución
+# Destellos desde La Farola — solución
 
 Breve = `.`, largo = `-`:
 
-`.-..` `---` `--.` `---` `...` → L O G O S (https://morsecode.world/international/translator.html)
+`--` `.-` `.-..` `.-` `-.-` `.-` → M A L A K A (https://morsecode.world/international/translator.html)
 
-Flag: `flag{LOGOS}` (se acepta en minúsculas).
+Flag: `flag{MALAKA}` (se acepta en minúsculas).

@@ -1,17 +1,18 @@
-name: El Velo de la Invitación
+name: Tinta Invisible en la Convocatoria
 author: Matteo
 category: Forensics
 value: 100
 type: standard
 state: visible
 description: |-
-  Muchos miran, pero pocos ven. La invitación es solo un velo tendido sobre la verdad.
-  El mensaje de los dioses no se lee, se revela.
+  Los mercaderes fenicios de Malaka comerciaban con la codiciada púrpura tiria, un pigmento capaz
+  de alterar su tono según la incidencia de la luz. El cartel oficial de reclutamiento de **secur0**
+  esconde un código de acceso impreso sobre el lienzo digital, imperceptible para el ojo desnudo.
 flags:
-  - flag{1nv1s1ble}
+  - flag{t1nt4_d3_purpur4_t1r14}
 hints:
-  - content: "Lo que el ojo mortal confunde con el fondo, una herramienta que juegue con los colores o los planos de bits lo separa (prueba StegOnline o Aperi'Solve)."
+  - content: "Lo que el ojo humano confunde con el fondo oscuro, una herramienta que altere niveles de brillo/contraste o planos de bits lo revela al instante (prueba StegOnline, Aperi'Solve o niveles en GIMP/Photoshop)."
     cost: 20
 tags: [imagen, principiante]
 files:
-  - dist/invitacion_juegos_piticos.png
+  - dist/convocatoria_secur0.png

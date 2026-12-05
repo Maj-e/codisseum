@@ -1,8 +1,8 @@
-# El Velo de la Invitación — solución
+# Tinta Invisible en la Convocatoria — solución
 
 Abajo del todo hay un texto con el color del fondo +3 en cada canal RGB.
 StegOnline / Aperi'Solve (planos de bits, *colour inversion*), o en GIMP *Colores → Niveles* / bote de pintura sin antialias.
 
-Flag: `flag{1nv1s1ble}`
+Flag: `flag{t1nt4_d3_purpur4_t1r14}`
 
-Para usar el diseño original de la invitación: guardarlo como `assets/invitacion_base.png` y relanzar `./deploy.sh build`.
+Para usar un diseño propio de cartel: guardarlo como `assets/convocatoria_base.png` y relanzar `./deploy.sh build`.

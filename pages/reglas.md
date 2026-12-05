@@ -1,34 +1,34 @@
-# Las Leyes del Codisseum
+# Protocolo Operación Malaka — secur0 CTF
 
-Las deidades de Simia IV —**Olympus**, **Void** y **Hades**— se disputan el favor de Apolo.
-Cada reto resuelto entrega una **bandera** que acerca a tu liga a la victoria.
+Bajo tres mil años de piedra —desde las factorías fenicias de **Malaka** y las gradas del **Teatro Romano** hasta las murallas de la **Alcazaba** y **Gibralfaro**—, alguien ha despertado una red de señales cifradas que recorre toda Málaga.
 
-## El formato de las banderas
+Bienvenidos al primer CTF de **secur0 Málaga**. Formad vuestra célula de análisis: cada reto resuelto os entregará una **bandera (flag)** que desvela una pieza del expediente y suma puntos a vuestro equipo.
 
-Todas las banderas siguen el mismo formato: `flag{loquesea}`
+## Formato de las banderas
 
-Ejemplo: `flag{R35u3lv3_R3T05}`
+Todas las banderas siguen el mismo formato exacto: `flag{loquesea}`
 
-## Las leyes
+Ejemplo: `flag{b13nv3n1d0s_4_s3cur0_m4l4g4}`
 
-1. **Leedlo todo.** El enunciado, la pista, el nombre del fichero… cada palabra puede ser una clave.
-2. **Buscad herramientas.** Es un reto de ciberseguridad: *todo* está en la red.
-3. **Las pistas cuestan puntos.** Cada pista desbloqueada se resta de vuestra puntuación. Pensadlo antes de pedir ayuda al oráculo.
-4. **No ataquéis la plataforma** ni a los demás equipos. Sólo los retos son vuestro campo de batalla.
-5. **El apoyo de la grada:** cada equipo puede recibir a un compañero de apoyo que **sólo puede mirar y hablar, nunca tocar el teclado**, durante un máximo de **X minutos**. *(Ajustar el día del evento.)*
-6. Algunos retos se desbloquean al resolver otros. Seguid el hilo de la historia.
+## Reglas de enfrentamiento
 
-## La biblioteca de los dioses
+1. **Leedlo todo con atención.** El contexto histórico, el título del reto, las pistas o el nombre del archivo pueden esconder la clave del problema.
+2. **Usad cualquier herramienta de análisis.** Es un evento de ciberseguridad: buscadores, scripts propios y utilidades online son vuestros aliados.
+3. **Las pistas cuestan puntos.** Si vuestro equipo se atasca, podéis solicitar inteligencia adicional en el reto a cambio de una pequeña penalización sobre vuestro marcador.
+4. **Respetad la infraestructura.** Está terminantemente prohibido atacar la plataforma CTFd, denegar el servicio, borrar archivos compartidos o sabotear a otros equipos. Sólo el contenido de los retos es vuestro objetivo.
+5. **Mentoría puntual:** si la organización habilita rondas de apoyo durante el evento, los mentores **sólo podrán orientar verbalmente, nunca tocar el teclado**, durante un máximo de **X minutos**. *(Ajustar según dinámica del evento.)*
+6. **Seguid el rastro.** Algunos archivos cifrados desbloquean los siguientes retos al resolverse.
 
-> *En Simia IV todos los hackers iban a un restaurante donde un famoso "chef de ciberseguridad"
-> les servía la mejor comida de la galaxia. Igual deberías probarla.*
+## Caja de herramientas del analista
 
-Otras herramientas que los sabios del Olimpo han usado alguna vez:
+> *Entre los analistas de secur0 corre el rumor de que existe una cocina suiza digital donde un famoso "Chef de la Ciberseguridad" prepara recetas capaces de decodificar casi cualquier formato en segundos. Quizá deberíais buscar su menú.*
 
-- Traductores de código Morse
-- Analizadores de espectro de audio
-- Lectores de metadatos (`exiftool`)
-- Comandos de la terminal: `file`, `grep`, `find`, `unzip`, `cat`
-- Búsqueda inversa de imágenes y mapas
+Otras herramientas habituales en operaciones de campo:
 
-Que el oráculo os sea favorable.
+- Decodificadores de código Morse y cifrados clásicos
+- Analizadores de espectrograma de audio (Audacity, Sonic Visualiser o visores web)
+- Inspectores de metadatos e imagen (`exiftool`, StegOnline, Aperi'Solve)
+- Comandos esenciales de terminal: `file`, `grep`, `find`, `unzip`, `cat`, `ssh`
+- Búsqueda inversa de imágenes y cartografía satelital (OSINT)
+
+Buena caza, operadores. **secur0 Málaga**.

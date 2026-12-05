@@ -1,8 +1,8 @@
-# El Canto Visual de Apolo — solución
+# Resonancia en la Cavea — solución
 
-Subir `profecia_apolo.wav` a https://academo.org/demos/spectrum-analyzer/ (o Audacity → vista *Espectrograma*,
+Subir `acustica_teatro.wav` a https://academo.org/demos/spectrum-analyzer/ (o Audacity → vista *Espectrograma*,
 Sonic Visualiser). La flag aparece dibujada entre 2 y 9 kHz.
 
-Flag: `flag{LIR4_D3_APOLO_REVELADA}`
+Flag: `flag{3C0S_D3L_T34TR0_R0M4N0}`
 
-Fichero generado por `gen.py` (si teníais el .wav original, ponedlo en `dist/` y borrad `gen.py`).
+Fichero generado por `gen.py`.

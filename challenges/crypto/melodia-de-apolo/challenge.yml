@@ -1,26 +1,27 @@
-name: La Melodía de Apolo
+name: El Códice de Gibralfaro
 author: Sergey
 category: Crypto
 value: 200
 type: standard
 state: visible
 description: |-
-  Apolo grabó el secreto final en una estela de mármol, pero lo protegió con la melodía de su lira.
-  Solo quien haya escuchado el eco de Delfos conoce el instrumento que abre esta puerta.
+  En la torre más alta del monte Gibralfaro —el antiguo *Jabal Faruh*, la montaña del faro—,
+  los analistas de **secur0** hallaron un segundo despacho cifrado con clave polialfabética.
+  Solo quien haya descifrado antes *La Estela de Malaka* posee la palabra que abre este candado.
 
   ```
-  Pv vl xwetp Xrryijo, owedp tr spzgipvke nipo,
-  Lxflz metpzio pt lleqdo dmtrpbf dpt fltugo.
-  Wi dudqta pa vl wmegfiae om cod lzodmj.
-  Sztf lza uirvfs wtvglv yadbr abcz.
+  Jr yw ctht hr Okjffpsitw, rtrqm gt tfvb dkowqe yi divne,
+  ywu ibymtcqa ajvpifmfjw bkwthfvbv ucg wygiu mb umrlti.
+  Vtc fmecf0 uvbbgos qe zmowfne qqiqhfp qm pcsxxei ewgye.
+  Aqpois gbzvitzitwu lsymrvg i ezmrv ewbtgr aw pwxxbzki.
 
-  fwix{ll_ulstkr_vpvte_lt_taza}
+  tqet{tc_pwxxbzki_qnjei_gt_tzxhzq}
   ```
 flags:
-  - flag{la_musica_vence_al_caos}
+  - flag{la_historia_cifra_el_futuro}
 hints:
-  - content: "La clave para resolver este enigma la encontrarás en El Eco de Delfos."
+  - content: "Es un cifrado de Vigenère. La clave para desencriptarlo aparece explícitamente al final del mensaje de La Estela de Malaka."
     cost: 30
 tags: [vigenere]
 requirements:
-  - El Eco de Delfos
+  - La Estela de Malaka

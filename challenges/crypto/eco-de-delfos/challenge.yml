@@ -1,25 +1,26 @@
-name: El Eco de Delfos
+name: La Estela de Malaka
 author: Sergey
 category: Crypto
 value: 100
 type: standard
 state: visible
 description: |-
-  Pitón, en su agonía, susurró un último mensaje al oráculo. Las palabras llegaron
-  distorsionadas, como un eco invertido. Los sacerdotes de Delfos lo transcribieron tal cual.
-  ¿Puedes recuperar lo que realmente dijo?
+  Durante unas obras de excavación junto al Teatro Romano, un sensor de la red **secur0**
+  captó una inscripción grabada en una estela fenicia oculta bajo siglos de cal y arena.
+  Las letras parecen desplazadas en círculo, como un dial náutico girado exactamente a mitad de vuelta.
+  ¿Puedes recuperar la transcripción original?
 
   ```
-  Ynf Zhfnf pnagnona ra ry Cneanfb phnaqb Ncbyb grafb fh nepb qbenqb.
-  Cvgba, yn frecvragr qry pnbf, ab chqb erfvfgve yn zrybqvn qvivan.
-  Ncbyb yn irapvb pba fh vafgehzragb fntenqb.
-  Rfphpun ovra, chrf yn pynir cnen ry fvthvragr zvfgrevb rf: YVEN
+  Ybf anirtnagrf qr Gveb shaqneba Znynxn zvenaqb ny zne qr Nyobena.
+  Onwb ynf cvrqenf qry Grngeb Ebznab fboerivir ha zrafnwr zvyranevb.
+  Yn erq frphe0 un vagreprcgnqb yn cevzren genafzvfvba ra ry chregb.
+  Nabgn ovra, chrf yn pynir cnen ry fvthvragr nepuvib rf: SRAVPVB
 
-  synt{ry_benphyb_ahapn_zvragr}
+  synt{ry_bevtra_qr_znynxn_qrfcvregn}
   ```
 flags:
-  - flag{el_oraculo_nunca_miente}
+  - flag{el_origen_de_malaka_despierta}
 hints:
-  - content: "Los griegos decían que ciertas palabras solo necesitan girarse 13 letras para revelar su verdad."
+  - content: "Los cartógrafos antiguos decían que ciertos alfabetos de 26 letras solo necesitan girarse 13 posiciones para revelar su verdad."
     cost: 20
 tags: [rot13, principiante]

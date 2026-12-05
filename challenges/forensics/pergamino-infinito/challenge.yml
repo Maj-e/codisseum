@@ -1,18 +1,19 @@
-name: El Pergamino Infinito de las Musas
-author: Codisseum
+name: El Censo Infinito del Puerto
+author: secur0
 category: Forensics
 value: 100
 type: standard
 state: visible
 description: |-
-  Las Musas han escrito cada canto entonado en honor a Apolo en un solo pergamino.
-  Es tan extenso que un mortal tardaría eones en leerlo. Solo quien sepa invocar
-  el filtro del conocimiento encontrará la estrofa que contiene la verdad divina.
+  El equipo de arqueología digital de **secur0** ha volcado en texto plano las cien mil entradas
+  del antiguo censo mercantil de la *Malaca* romana: cargamentos de *garum*, ánforas de aceite,
+  tributos marítimos y edictos de la *Lex Flavia Malacitana*.
+  Leerlo a mano llevaría semanas, pero un buen analista sabe filtrar la aguja exacta en el pajar.
 flags:
-  - flag{gr3p_th3_muf4s_s0ng}
+  - flag{gr3p_3l_c3ns0_d3_m4l4c4}
 hints:
-  - content: "No intentes leer cada palabra del papiro. Usa un filtro que busque solo el patrón de los elegidos: flag{"
+  - content: "No abras ni leas las 100.000 líneas a ojo. Usa en la terminal un comando de filtrado de texto (como grep o findstr) buscando directamente el prefijo exacto: flag{"
     cost: 20
 tags: [linux, grep, principiante]
 files:
-  - dist/pergamino.txt
+  - dist/censo_portuario.txt

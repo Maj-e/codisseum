@@ -1,19 +1,20 @@
-name: La Sombra del Autor
+name: La Huella del Escriba
 author: Matteo
 category: Forensics
 value: 100
 type: standard
 state: visible
 description: |-
-  Toda obra tiene un autor y una sombra que la acompaña. En los Juegos Píticos, incluso lo
-  que no se ve tiene un nombre. Interrogad a la sombra si queréis conocer la verdad.
+  Todo documento digital conserva la firma silenciosa de quien lo forjó. Igual que los alfareros
+  estampaban su sello en la base del barro húmedo, quien diseñó la convocatoria de **secur0**
+  olvidó borrar su rastro en las propiedades internas del archivo.
 
-  *(Es la misma invitación que en El Velo de la Invitación.)*
+  *(Usa la misma imagen de Tinta Invisible en la Convocatoria.)*
 flags:
-  - flag{D0_N0t_Trust_Th3_G0d_0f_D3c3pt10n}
+  - flag{m3t4d4t0s_d3l_4rch1v3r0_s3cur0}
 hints:
-  - content: "Los archivos también tienen DNI: quién los creó, cuándo, con qué. Busca un lector de metadatos (exiftool o cualquiera online)."
+  - content: "Los archivos tienen su propio DNI oculto: autor, cámara, software, fecha... Analízalo con un lector de metadatos como exiftool o cualquier visor EXIF online."
     cost: 20
 tags: [metadatos, principiante]
 files:
-  - dist/invitacion_juegos_piticos.png
+  - dist/convocatoria_secur0.png

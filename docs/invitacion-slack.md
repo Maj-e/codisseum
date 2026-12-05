@@ -1,9 +1,11 @@
-# Mensaje de invitación (Slack)
+# Mensaje de convocatoria — Comunidad secur0 Málaga (Discord / Telegram / WhatsApp / Redes)
 
-Hola hackers!!, ¿cómo estáis?
+¡Buenas a todos, hackers! 👋
 
-Me paso por aquí para recordaros que mañana es el día de la presentación de las ligas, y os vamos a presentar el CTF que os mencioné hace un par de semanas. ¡Va a estar muy chulo! Y ya veréis cómo se lo han currado nuestros compis <nombres>, que nunca habían hecho nada parecido y menos aún montado un CTF. Y por supuesto, vais a ver cómo se puede aprender de forma divertida sin sacrificar vuestro tiempo del common core.
+Os escribimos para invitaros oficialmente al próximo encuentro de **secur0 Málaga**, la comunidad abierta de ciberseguridad que estamos construyendo en la ciudad. Para celebrarlo a lo grande, hemos preparado **secur0 CTF: Operación Malaka**, una competición práctica pensada para aprender, conocer gente del sector y pasarlo genial sin importar vuestro nivel previo.
 
-Cuento con vosotros para acoger como se merecen a los nuevos estudiantes, y para aquellos que quieran participar en montar proyectos, hablaremos más adelante 🙂
+Nuestros compañeros `<nombres>` han diseñado una trama de retos inspirada en los secretos históricos y urbanos de Málaga —desde la antigua Malaka fenicia y la Alcazaba hasta nuestro puerto actual— donde podréis tocar criptografía, análisis forense, esteganografía, OSINT y Linux en equipo.
 
-> Por cierto, os recuerdo lo que es un CTF: un *Capture The Flag* se juega resolviendo retos de varias categorías de ciberseguridad y encontrando banderas, como por ejemplo `flag{R35u3lv3_R3T05}`, para pasar luego al siguiente reto.
+Tanto si estáis dando vuestros primeros pasos en ciberseguridad como si ya tenéis experiencia y queréis echar un buen rato con la comunidad (o incluso sumaros a organizar próximos talleres y retos), os esperamos con los brazos abiertos.
+
+> **¿Nunca has jugado un CTF?** Un *Capture The Flag* es un juego por equipos en el que resolvéis pequeños acertijos técnicos de ciberseguridad para encontrar "banderas" ocultas con el formato `flag{ejemplo_de_bandera}` y sumar puntos en el marcador.

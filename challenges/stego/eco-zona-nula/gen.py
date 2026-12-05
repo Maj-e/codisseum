@@ -5,17 +5,17 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-FLAG = "flag{3c0_d3_l4_z0n4_nul4}"
+FLAG = "flag{fr3cu3nc14_4lb0r4n_sstv}"
 RATE = 22050
 W, H = 320, 256
 
 
 def make_image() -> Image.Image:
-    img = Image.new("RGB", (W, H), (10, 10, 30))
+    img = Image.new("RGB", (W, H), (10, 14, 32))
     d = ImageDraw.Draw(img)
-    d.text((W // 2, 50), "ZONA NULA", fill=(255, 200, 0), font=ImageFont.load_default(size=36), anchor="mm")
-    d.text((W // 2, 130), FLAG, fill=(255, 255, 255), font=ImageFont.load_default(size=20), anchor="mm")
-    d.text((W // 2, 210), "CODISSEUM", fill=(120, 180, 255), font=ImageFont.load_default(size=24), anchor="mm")
+    d.text((W // 2, 50), "MAR DE ALBORAN", fill=(255, 200, 0), font=ImageFont.load_default(size=30), anchor="mm")
+    d.text((W // 2, 130), FLAG, fill=(255, 255, 255), font=ImageFont.load_default(size=18), anchor="mm")
+    d.text((W // 2, 210), "secur0 MALAGA", fill=(100, 210, 255), font=ImageFont.load_default(size=24), anchor="mm")
     return img
 
 
@@ -57,7 +57,7 @@ def build(out_dir: Path):
     data = (np.sin(phase) * 28000).astype("<i2")
 
     out_dir.mkdir(parents=True, exist_ok=True)
-    with wave.open(str(out_dir / "transmision_zona_nula.wav"), "wb") as wf:
+    with wave.open(str(out_dir / "transmision_alboran.wav"), "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
         wf.setframerate(RATE)

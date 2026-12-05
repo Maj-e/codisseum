@@ -1,4 +1,4 @@
-name: codisseum
+name: secur0-ctf
 
 services:
   ctfd:
@@ -49,13 +49,13 @@ services:
     restart: unless-stopped
     networks: [internal]
 
-  # Reto "Las Grutas de la Fócida": SSH compartido, aislado de la plataforma.
+  # Reto "Los Aljibes de la Alcazaba": SSH compartido, aislado de la plataforma.
   grutas:
     build:
       context: ./services/grutas
       args:
-        PLAYER_USER: ${GRUTAS_USER:-iniciado}
-        PLAYER_PASSWORD: ${GRUTAS_PASSWORD:-delfos}
+        PLAYER_USER: ${GRUTAS_USER:-operador}
+        PLAYER_PASSWORD: ${GRUTAS_PASSWORD:-malaka}
     restart: unless-stopped
     ports:
       - "${SSH_PORT:-2222}:22"

@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-FLAG = "flag{LIR4_D3_APOLO_REVELADA}"
+FLAG = "flag{3C0S_D3L_T34TR0_R0M4N0}"
 RATE = 44100
 F_MIN, F_MAX = 2000, 9000
 COL_SECONDS = 0.012
@@ -31,7 +31,7 @@ def build(out_dir: Path):
         if amp.max() > 0:
             sig += amp * np.sin(2 * np.pi * freqs[r] * t + rng.uniform(0, 2 * np.pi))
 
-    # zumbido de la lira + algo de ruido para que al oído no se entienda nada
+    # zumbido acústico + algo de ruido para que al oído no se entienda nada
     hum = 0.25 * np.sin(2 * np.pi * 220 * t) + 0.15 * np.sin(2 * np.pi * 330 * t)
     sig = sig / np.abs(sig).max() * 0.6 + hum + rng.normal(0, 0.02, n)
     pad = np.zeros(RATE // 2)
@@ -39,7 +39,7 @@ def build(out_dir: Path):
     data = (sig / np.abs(sig).max() * 32000).astype("<i2")
 
     out_dir.mkdir(parents=True, exist_ok=True)
-    with wave.open(str(out_dir / "profecia_apolo.wav"), "wb") as wf:
+    with wave.open(str(out_dir / "acustica_teatro.wav"), "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
         wf.setframerate(RATE)

@@ -1,32 +1,26 @@
-name: Allí Donde el Metal Adopta Forma Divina
+name: El Guardián de Bronce en la Bahía
 author: Luis
 category: OSINT
 value: 200
 type: standard
 state: visible
 description: |-
-  Las deidades de Simia IV no se conformaron con dividir su propio mundo. Su necesidad de competir
-  las ha llevado más lejos… incluso hasta la Tierra.
+  El último punto de encuentro de la operación no está oculto en un servidor, sino a plena luz
+  del sol en nuestra propia ciudad. Un informante de **secur0** dejó el paquete junto a una figura
+  forjada en metal que emergió frente al mar y desató debate, titulares y miradas divididas
+  entre quienes paseaban por el litoral malagueño.
 
-  Han comenzado a reclamar antiguos símbolos de poder, apropiándose de los dioses que una vez
-  creísteis vuestros.
+  No está escondido en un callejón, pero tampoco basta con saber cómo se llama: importa el punto
+  exacto desde el que vigila las aguas.
 
-  Allí donde el metal adopta forma divina, han dejado su marca… Aunque no todos los humanos han
-  aceptado su llegada. Void sembró la polémica con el símbolo, Olympus generó el debate y Hades
-  el rechazo y la conversación entre quienes lo contemplaban.
+  Localiza las coordenadas exactas donde se alza este símbolo costero.
 
-  No está oculto, pero tampoco es evidente. A veces, lo importante no es lo que ves… sino hacia
-  dónde mira.
-
-  Encuentra el lugar exacto donde descansa el símbolo y quizás no seas el primero en cuestionar
-  su presencia.
-
-  Formato de la flag: `flag{XX.XXX_-X.XXX}` (latitud_longitud, 3 decimales)
+  Formato de la flag: `flag{XX.XXX_-X.XXX}` (latitud_longitud, redondeadas a 3 decimales)
 flags:
   - flag{36.717_-4.419}
 hints:
-  - content: "Se necesita una localización."
+  - content: "Usa búsqueda inversa de imágenes (Google Lens / Yandex) para identificar la escultura en el puerto de Málaga y luego consulta sus coordenadas exactas en Google Maps."
     cost: 40
-tags: [geoint]
+tags: [geoint, osint]
 files:
   - dist/simbolo.jpg

@@ -44,7 +44,7 @@ def setup_or_login(s):
     if r.url.rstrip("/").endswith("/setup") and "ctf_name" in r.text:
         print("→ Primera ejecución: asistente de configuración")
         data = {
-            "ctf_name": ENV.get("CTF_NAME", "Codisseum"),
+            "ctf_name": ENV.get("CTF_NAME", "secur0 CTF"),
             "ctf_description": ENV.get("CTF_DESCRIPTION", ""),
             "user_mode": ENV.get("USER_MODE", "teams"),
             "challenge_visibility": "private",

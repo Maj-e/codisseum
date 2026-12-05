@@ -1,67 +1,74 @@
-# Codisseum — Los Juegos Píticos de Simia IV
+# secur0 CTF — Operación Malaka
 
-CTF para principiantes sobre [CTFd](https://ctfd.io) (equipos, pistas de pago, prerrequisitos),
-con un reto SSH propio. Todo se despliega con un comando.
+Plataforma CTF de iniciación para la comunidad **secur0 Málaga**, montada sobre [CTFd](https://ctfd.io) (modo equipos, pistas con coste y prerrequisitos) junto con un servidor SSH aislado propio.
 
-## Despliegue
+Inspirado en la historia oculta de Málaga (la *Malaka* fenicia, el Teatro Romano, los aljibes de la Alcazaba, Gibralfaro y el puerto actual) conectada con una operación moderna de análisis de **secur0**.
 
-Requisitos: Docker + Docker Compose v2. Nada más (Python y sus librerías van dentro de un contenedor).
+---
+
+## Despliegue Multiplataforma (macOS, Linux y Windows)
+
+**Único requisito:** Docker + Docker Compose v2 (Docker Desktop u OrbStack en Mac, Docker Engine en Linux, o Docker Desktop + **Git Bash / WSL2** en Windows). No hace falta instalar Python ni librerías en tu máquina.
 
 ```bash
 ./deploy.sh up
 ```
 
-La primera vez crea `.env` con secretos aleatorios, genera los ficheros de los retos, levanta
-CTFd + MariaDB + Redis + el SSH de las Grutas, hace el asistente de configuración de CTFd e importa
-retos y la página `/reglas`. Al final imprime la URL y la contraseña de admin.
+> **En Windows:** abre **Git Bash** (incluido con Git for Windows) o una terminal **WSL2** con Docker Desktop abierto y ejecuta el mismo comando `./deploy.sh up`. El script gestiona automáticamente permisos de volúmenes, conversión de rutas MSYS y saltos de línea CRLF.
 
-**Antes del evento:** pon en `.env` `PUBLIC_HOST` = IP/dominio del servidor y relanza `./deploy.sh import`.
+La primera vez crea `.env` con secretos aleatorios, genera los archivos multimedia/forenses de los retos, levanta CTFd + MariaDB + Redis + el contenedor SSH de los Aljibes, completa el asistente de configuración de CTFd e importa todos los retos y la página `/reglas`. Al terminar muestra en consola la URL y la contraseña de administrador.
+
+**Antes del evento en servidor público:** pon en `.env` `PUBLIC_HOST=<IP-o-dominio>` y ejecuta `./deploy.sh import`.
 
 | Comando | Qué hace |
 |---|---|
-| `./deploy.sh up` | Todo (idempotente, se puede relanzar) |
-| `./deploy.sh build [reto]` | Regenera los ficheros `dist/` |
-| `./deploy.sh import` | Sube los cambios de `challenge.yml` / `pages/` (conserva resoluciones) |
-| `./deploy.sh qr <url>` | QR para entrar en la liga → `out/qr-liga.png` |
-| `./deploy.sh backup` | Volcado de la base de datos en `out/` |
-| `./deploy.sh status` / `logs [servicio]` / `down` | Operación |
-| `./deploy.sh reset` | Borra **todo** (equipos, resoluciones, config) |
+| `./deploy.sh up` | Despliegue completo (idempotente, se puede relanzar sin perder datos) |
+| `./deploy.sh build [reto]` | Regenera los ficheros `dist/` de los retos |
+| `./deploy.sh import` | Sincroniza cambios de `challenge.yml` y `pages/` (conserva resoluciones) |
+| `./deploy.sh qr [url]` | Genera QR de acceso → `out/qr-registro.png` |
+| `./deploy.sh backup` | Volcado SQL de la base de datos en `out/` |
+| `./deploy.sh status` / `logs [servicio]` / `down` | Estado, logs en vivo y apagado (conservando datos) |
+| `./deploy.sh reset` | **Borra todo** (equipos, resoluciones, volúmenes y configuración) |
 
-## Retos
+---
 
-| Reto | Cat. | Autor | Pts | Fichero |
+## Catálogo de Retos (Operación Malaka)
+
+| Reto | Categoría | Autor | Pts | Archivo / Servicio |
 |---|---|---|---|---|
-| El Eco de Delfos (ROT13) | Crypto | Sergey | 100 | — |
-| La Melodía de Apolo (Vigenère, clave del anterior) | Crypto | Sergey | 200 | — |
-| El Eco del Oráculo (Morse) | Misc | Miguel | 100 | — |
-| El Canto Visual de Apolo (espectrograma) | Stego | Juan | 150 | generado |
-| El Velo de la Invitación (texto en color casi invisible) | Forensics | Matteo | 100 | generado |
-| La Sombra del Autor (metadatos) | Forensics | Matteo | 100 | misma imagen |
-| El Pergamino Infinito de las Musas (grep) | Forensics | — | 100 | generado |
-| La Ofrenda de la Serpiente (magic bytes) | Forensics | — | 150 | generado |
-| Las Grutas de la Fócida (find por SSH) | Linux | — | 200 | contenedor `grutas` |
-| Allí Donde el Metal Adopta Forma Divina (Poseidón, Málaga) | OSINT | Luis | 200 | **falta la imagen** |
-| El Eco de la Zona Nula (SSTV) | Stego | — | 250 | generado, **oculto: borrador** |
+| La Estela de Malaka (ROT13) | Crypto | Sergey | 100 | — |
+| El Códice de Gibralfaro (Vigenère, clave del anterior) | Crypto | Sergey | 200 | — |
+| Destellos desde La Farola (Morse) | Misc | Miguel | 100 | — |
+| Resonancia en la Cavea (espectrograma) | Stego | Juan | 150 | `acustica_teatro.wav` (generado) |
+| Tinta Invisible en la Convocatoria (color +3 RGB) | Forensics | Matteo | 100 | `convocatoria_secur0.png` (generado) |
+| La Huella del Escriba (metadatos EXIF/PNG) | Forensics | Matteo | 100 | misma imagen |
+| El Censo Infinito del Puerto (`grep` en 100k líneas) | Forensics | secur0 | 100 | `censo_portuario.txt` (generado) |
+| El Contrabando del Corsario (magic bytes ZIP/JPG) | Forensics | secur0 | 150 | `reliquia_alcazaba.jpg` (generado) |
+| Los Aljibes de la Alcazaba (`find` por SSH) | Linux | secur0 | 200 | contenedor `grutas` (`operador@HOST:2222`) |
+| El Guardián de Bronce en la Bahía (Poseidón, Málaga) | OSINT | Luis | 200 | `simbolo.jpg` (**falta añadir foto**) |
+| Señal Fantasma en Alborán (audio SSTV Martin M1) | Stego | secur0 | 250 | `transmision_alboran.wav` (**oculto por defecto**) |
 
-Cada reto está en `challenges/<categoría>/<reto>/`:
+Cada reto vive en `challenges/<categoría>/<carpeta>/`:
 
-- `challenge.yml` — enunciado, flag, pistas, puntos (formato compatible con `ctfcli`)
-- `gen.py` — genera los ficheros del jugador en `dist/` (determinista)
-- `SOLUTION.md` — solución para organizadores (**no se sube**)
+- `challenge.yml` — enunciado, flag, pistas, prerrequisitos y puntos (compatible con `ctfcli`)
+- `gen.py` — genera de forma determinista los ficheros descargables en `dist/`
+- `SOLUTION.md` — guía de resolución para organizadores (**no se sube a CTFd**)
 
-Añadir un reto = crear una carpeta con su `challenge.yml` y lanzar `./deploy.sh import`.
-En `description` y `connection_info` se pueden usar variables de `.env`: `{{PUBLIC_HOST}}`, `{{SSH_PORT}}`…
+Para añadir un reto nuevo basta con crear su carpeta con `challenge.yml` y ejecutar `./deploy.sh import`.
+En `description` y `connection_info` puedes usar cualquier variable de `.env`: `{{PUBLIC_HOST}}`, `{{SSH_PORT}}`, `{{GRUTAS_USER}}`, etc.
 
-## Pendiente
+---
 
-- [ ] **Geolocalización:** poner la foto de la estatua en `challenges/osint/geolocalizacion/dist/simbolo.jpg` (sin GPS: `exiftool -all= simbolo.jpg`).
-- [ ] **Zona Nula:** enunciado y flag reinventados (se perdieron). Revisar y poner `state: visible`.
-- [ ] **Invitación:** si se recupera el diseño original → `challenges/forensics/velo-invitacion/assets/invitacion_base.png` y `./deploy.sh build && ./deploy.sh import`.
-- [ ] Reglas: fijar el tiempo del "apoyo de la grada" en `pages/reglas.md`.
-- [ ] Ver `docs/checklist-dia-D.md`.
+## Pendiente antes del evento
 
-## Notas
+- [ ] **OSINT (`geolocalizacion`):** colocar la foto de la estatua en `challenges/osint/geolocalizacion/dist/simbolo.jpg` limpiando antes los metadatos GPS (`exiftool -all= simbolo.jpg`).
+- [ ] **SSTV (`eco-zona-nula`):** si queréis incluir *Señal Fantasma en Alborán* en la competición, cambiar `state: hidden` a `state: visible` en su `challenge.yml`.
+- [ ] **Cartel personalizado (opcional):** si diseñáis un cartel gráfico propio para la convocatoria, guardadlo como `challenges/forensics/velo-invitacion/assets/convocatoria_base.png` y ejecutad `./deploy.sh build && ./deploy.sh import` (el script incrustará solo la flag invisible y los metadatos).
+- [ ] **Reglas:** ajustar los minutos de mentoría en `pages/reglas.md` si aplica.
+- [ ] Revisar `docs/checklist-dia-D.md`.
 
-- Las flags siguen todas el formato `flag{...}` (en las notas antiguas algunas eran `42CTF{...}`; se han unificado y los textos cifrados se han regenerado).
-- En CTFd un equipo **no puede comprar una pista con 0 puntos**: las pistas sólo se desbloquean después de resolver algo.
-- El SSH de las Grutas es compartido entre todos: sistema de ficheros de sólo lectura, sin forwarding, límites de CPU/RAM/procesos, y en una red separada de CTFd.
+## Notas técnicas
+
+- Todas las flags usan el formato `flag{...}`.
+- En CTFd un equipo **no puede desbloquear pistas de pago teniendo 0 puntos**: primero deben puntuar en algún reto inicial.
+- El servidor SSH de *Los Aljibes de la Alcazaba* es compartido entre todos los equipos y está aislado: sistema de ficheros en modo sólo lectura, sin redirección de puertos, con límites de CPU/RAM/procesos y en una red Docker separada de CTFd y la base de datos.

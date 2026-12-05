@@ -1,21 +1,23 @@
-name: El Canto Visual de Apolo
+name: Resonancia en la Cavea
 author: Juan
 category: Stego
 value: 150
 type: standard
 state: visible
 description: |-
-  Tras la derrota de Pitón, Apolo pulsó las cuerdas de su lira dorada para purificar el templo
-  de Delfos. El sonido resultante no era una melodía común; era una profecía vibrando en el aire.
-  La Pitia, en su trance, advirtió a los guerreros:
+  Los arquitectos romanos diseñaron la *cavea* del Teatro Romano de Málaga para proyectar hasta el
+  susurro más leve desde la *orchestra* hasta la última grada, a los pies de la Alcazaba.
+  Anoche, un micrófono direccional de **secur0** captó allí una resonancia artificial en plena madrugada.
 
-  > *"No busquéis la verdad en lo que vuestros oídos perciben, sino en la forma que el sonido
-  > dibuja en el éter. El mensaje de los dioses no se escucha, se contempla."*
+  El informe del analista adjunta una nota:
+
+  > *"No busquéis la clave en lo que vuestros oídos escuchan, sino en la silueta que las ondas
+  > dibujan en el aire. Hay secretos que no se oyen: se miran."*
 flags:
-  - flag{LIR4_D3_APOLO_REVELADA}
+  - flag{3C0S_D3L_T34TR0_R0M4N0}
 hints:
-  - content: "Apolo no habla con palabras, sino con la geometría de la armonía. Para revelar el secreto de la lira, deja de escuchar el ruido y empieza a observar las frecuencias. Lo que para el mortal es un zumbido, para el oráculo es una pintura de luz en el espectro."
+  - content: "Deja de escuchar el zumbido y analiza las frecuencias del audio de forma visual. Abre el archivo en un visor de espectrogramas (Audacity en vista Espectrograma, Sonic Visualiser o cualquier Spectrum Analyzer online)."
     cost: 30
 tags: [audio, espectrograma]
 files:
-  - dist/profecia_apolo.wav
+  - dist/acustica_teatro.wav

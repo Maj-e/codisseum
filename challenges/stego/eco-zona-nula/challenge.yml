@@ -1,20 +1,20 @@
-# BORRADOR: el enunciado y la flag originales se perdieron (sólo quedaba "SSTV" y la
-# herramienta en las notas). Texto y flag reinventados -> revisar y pasar a state: visible.
-name: El Eco de la Zona Nula
-author: Codisseum
+# Reto SSTV opcional (actualmente oculto; pasar a state: visible para activarlo en el evento).
+name: Señal Fantasma en Alborán
+author: secur0
 category: Stego
 value: 250
 type: standard
 state: hidden
 description: |-
-  Desde la Zona Nula de Simia IV llega una transmisión que nadie consigue entender:
-  chirridos, silbidos, un canto de máquinas. Los antiguos radioaficionados del Olimpo
-  decían que algunas voces no se escuchan... se **ven**, línea a línea.
+  Una antena costera de **secur0** en los Montes de Málaga ha captado una extraña transmisión VHF
+  procedente de aguas abiertas del mar de Alborán: chirridos, pulsos de sincronía y barridos
+  analógicos propios de la Guerra Fría. Los viejos radioaficionados del puerto dicen que algunas
+  transmisiones de voz en realidad se reconstruyen **línea a línea**, como una fotografía.
 flags:
-  - flag{3c0_d3_l4_z0n4_nul4}
+  - flag{fr3cu3nc14_4lb0r4n_sstv}
 hints:
-  - content: "Los dioses de la radio enviaban imágenes lentas por el éter. Busca cómo se llamaba esa televisión de barrido lento."
+  - content: "Los radioaficionados y las estaciones espaciales envían imágenes por radio mediante Televisión de Barrido Lento (SSTV). Busca un decodificador SSTV online o la app Robot36."
     cost: 40
 tags: [audio, sstv]
 files:
-  - dist/transmision_zona_nula.wav
+  - dist/transmision_alboran.wav

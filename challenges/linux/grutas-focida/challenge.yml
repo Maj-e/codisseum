@@ -1,17 +1,18 @@
-name: Las Grutas de la Fócida
-author: Codisseum
+name: Los Aljibes de la Alcazaba
+author: secur0
 category: Linux
 value: 200
 type: standard
 state: visible
 description: |-
-  Te has adentrado en las profundidades de la tierra donde los vapores de la Pitia surgen.
-  Entre miles de vasijas olvidadas, debes encontrar aquella que pesa exactamente **42 dracmas**
-  y pertenece a la **Suma Sacerdotisa** para obtener su bendición.
+  Bajo los patios nazaríes de la Alcazaba de Málaga se extiende un laberinto subterráneo de
+  bóvedas y canales hidráulicos digitalizados en un nodo aislado de **secur0**.
+  Entre miles de ánforas catalogadas en el servidor, solo una contiene el sello verdadero:
+  aquella que pesa exactamente **53 siclos (bytes)** y figura como propiedad del **alcaide**.
 connection_info: "ssh {{GRUTAS_USER}}@{{PUBLIC_HOST}} -p {{SSH_PORT}}   (contraseña: {{GRUTAS_PASSWORD}})"
 flags:
-  - flag{f1nd_th3_pyth1an_v4p0rs}
+  - flag{4lj1b3s_d3_m4l4k4_ssh}
 hints:
-  - content: "Para navegar por el abismo, busca la precisión: el nombre de la llave, el peso exacto de la piedra y quién es su dueño."
+  - content: "Conéctate por SSH y utiliza el comando 'find' sobre ~/aljibes combinando dos filtros exactos a la vez: tamaño en bytes (-size 53c) y usuario propietario (-user alcaide)."
     cost: 40
 tags: [linux, find, ssh]

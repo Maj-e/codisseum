@@ -1,9 +1,9 @@
-# La Ofrenda de la Serpiente — solución
+# El Contrabando del Corsario — solución
 
 ```
-file ofrenda_piton.jpg      # -> Zip archive data
-unzip ofrenda_piton.jpg
-cat ofrenda/ultimo_aliento.txt
+file reliquia_alcazaba.jpg      # -> Zip archive data
+unzip reliquia_alcazaba.jpg
+cat alijo/manifiesto_secreto.txt
 ```
 
-Flag: `flag{tr0jan_h0rs3_byt3s}`
+Flag: `flag{c0ntr4b4nd0_3n_l0s_m4g1c_byt3s}`

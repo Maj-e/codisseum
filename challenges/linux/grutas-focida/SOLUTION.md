@@ -1,13 +1,13 @@
-# Las Grutas de la Fócida — solución
+# Los Aljibes de la Alcazaba — solución
 
 ```
-ssh iniciado@HOST -p 2222        # contraseña: delfos (configurable en .env)
-find ~/grutas/ -type f -size 42c -user sacerdotisa
+ssh operador@HOST -p 2222        # contraseña: malaka (configurable en .env)
+find ~/aljibes/ -type f -size 53c -user alcaide
 cat <ruta>
 ```
 
-Sólo `-size 42c` no basta (hay vasijas de 42 bytes de otros dueños) y sólo `-user` tampoco
-(la sacerdotisa tiene más vasijas). El laberinto lo genera `services/grutas/generar_grutas.py`
+Sólo `-size 53c` no basta (hay ánforas de 53 bytes de otros custodios) y sólo `-user alcaide` tampoco
+(el alcaide tiene más ánforas con otros tamaños). El laberinto lo genera `services/grutas/generar_grutas.py`
 al construir la imagen (semilla fija → misma ruta siempre).
 
-Flag: `flag{f1nd_th3_pyth1an_v4p0rs}`
+Flag: `flag{4lj1b3s_d3_m4l4k4_ssh}`
