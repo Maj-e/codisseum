@@ -1,6 +1,6 @@
 # secur0 CTF — Operación Malaka
 
-Plataforma CTF de iniciación para la comunidad **secur0 Málaga**, montada sobre [CTFd](https://ctfd.io) (modo equipos, pistas con coste y prerrequisitos) junto con un servidor SSH aislado propio.
+Plataforma CTF de iniciación para la comunidad **secur0 Málaga**, montada sobre [CTFd](https://ctfd.io) (modo individual, pistas con coste y prerrequisitos) junto con un servidor SSH aislado propio.
 
 Inspirado en la historia oculta de Málaga (la *Malaka* fenicia, el Teatro Romano, los aljibes de la Alcazaba, Gibralfaro y el puerto actual) conectada con una operación moderna de análisis de **secur0**.
 
@@ -28,7 +28,7 @@ La primera vez crea `.env` con secretos aleatorios, genera los archivos multimed
 | `./deploy.sh qr [url]` | Genera QR de acceso → `out/qr-registro.png` |
 | `./deploy.sh backup` | Volcado SQL de la base de datos en `out/` |
 | `./deploy.sh status` / `logs [servicio]` / `down` | Estado, logs en vivo y apagado (conservando datos) |
-| `./deploy.sh reset` | **Borra todo** (equipos, resoluciones, volúmenes y configuración) |
+| `./deploy.sh reset` | **Borra todo** (jugadores, resoluciones, volúmenes y configuración) |
 
 ---
 
@@ -70,5 +70,5 @@ En `description` y `connection_info` puedes usar cualquier variable de `.env`: `
 ## Notas técnicas
 
 - Todas las flags usan el formato `flag{...}`.
-- En CTFd un equipo **no puede desbloquear pistas de pago teniendo 0 puntos**: primero deben puntuar en algún reto inicial.
-- El servidor SSH de *Los Aljibes de la Alcazaba* es compartido entre todos los equipos y está aislado: sistema de ficheros en modo sólo lectura, sin redirección de puertos, con límites de CPU/RAM/procesos y en una red Docker separada de CTFd y la base de datos.
+- En CTFd un jugador **no puede desbloquear pistas de pago teniendo 0 puntos**: primero debe puntuar en algún reto inicial.
+- El servidor SSH de *Los Aljibes de la Alcazaba* es compartido entre todos los jugadores y está aislado: sistema de ficheros en modo sólo lectura, sin redirección de puertos, con límites de CPU/RAM/procesos y en una red Docker separada de CTFd y la base de datos.

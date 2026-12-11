@@ -2,7 +2,7 @@
 
 ## La víspera
 - [ ] `PUBLIC_HOST` correcto en `.env` → `./deploy.sh up`
-- [ ] Hacer **todo** el CTF con una cuenta/equipo de prueba en incógnito (y borrarlos después en Admin → Users / Teams)
+- [ ] Hacer **todo** el CTF con una cuenta de prueba en incógnito (y borrarla después en Admin → Users)
 - [ ] Comprobar desde otra máquina: `ssh operador@HOST -p 2222` (contraseña: `malaka` o la definida en `.env`)
 - [ ] Publicar el mensaje de convocatoria en los canales de **secur0 Málaga** (`docs/invitacion-slack.md`)
 - [ ] `./deploy.sh backup`

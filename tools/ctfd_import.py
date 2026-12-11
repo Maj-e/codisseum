@@ -46,13 +46,12 @@ def setup_or_login(s):
         data = {
             "ctf_name": ENV.get("CTF_NAME", "secur0 CTF"),
             "ctf_description": ENV.get("CTF_DESCRIPTION", ""),
-            "user_mode": ENV.get("USER_MODE", "teams"),
+            "user_mode": "users",  # individual: sin equipos
             "challenge_visibility": "private",
             "account_visibility": "public",
             "score_visibility": "public",
             "registration_visibility": "public",
             "verify_emails": "false",
-            "team_size": ENV.get("TEAM_SIZE", ""),
             "name": ENV["ADMIN_NAME"],
             "email": ENV["ADMIN_EMAIL"],
             "password": ENV["ADMIN_PASSWORD"],
@@ -82,6 +81,15 @@ def setup_or_login(s):
     s.cookies.clear()
     s.headers["Authorization"] = "Token " + r.json()["data"]["value"]
     s.headers["Content-Type"] = "application/json"  # CTFd sólo acepta el token con JSON (o subida de ficheros)
+
+
+def ensure_user_mode(s):
+    """Fuerza el modo individual también en despliegues creados antes en modo equipos."""
+    cfg = api(s, "GET", "/configs/user_mode") or {}
+    if cfg.get("value") != "users":
+        api(s, "PATCH", "/configs", json={"user_mode": "users"})
+        print("→ Modo de juego cambiado a individual (users).")
+        print("  ⚠ Si ya había equipos o resoluciones de prueba, haz ./deploy.sh reset y vuelve a desplegar.")
 
 
 def api(s, method, path, **kw):
@@ -157,6 +165,7 @@ def main():
     s = requests.Session()
     wait_up(s)
     setup_or_login(s)
+    ensure_user_mode(s)
 
     existing = {c["name"]: c["id"] for c in api(s, "GET", "/challenges?view=admin") or []}
     specs = []

@@ -6,7 +6,7 @@
 #   ./deploy.sh qr <url>      genera out/qr-registro.png (enlace de registro/invitación)
 #   ./deploy.sh status|logs|down
 #   ./deploy.sh backup        exporta la base de datos a out/
-#   ./deploy.sh reset         BORRA todo (base de datos, equipos, resoluciones)
+#   ./deploy.sh reset         BORRA todo (base de datos, jugadores, resoluciones)
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -102,7 +102,7 @@ case "${1:-up}" in
            f="out/backup-$(date +%Y%m%d-%H%M%S).sql"
            $DC exec -T db mariadb-dump -uroot -p"$DB_ROOT_PASSWORD" ctfd > "$f"; echo "✓ $f" ;;
   reset)   check_docker
-           read -rp "Esto borra equipos, resoluciones y configuración. Escribe 'borrar': " a
+           read -rp "Esto borra jugadores, resoluciones y configuración. Escribe 'borrar': " a
            [[ "$a" == "borrar" ]] && $DC down -v && echo "✓ Todo borrado" ;;
   *)       sed -n '2,10p' "$0"; exit 1 ;;
 esac
